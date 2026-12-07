@@ -4,6 +4,8 @@ import { getAllSolutions } from '@/lib/solutions-content';
 import { products } from '@/lib/products-content';
 import { getAllResourceSlugs } from '@/lib/resources';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.ministrymotion.com';
   const now = new Date();

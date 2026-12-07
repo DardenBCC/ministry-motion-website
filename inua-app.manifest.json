@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "entityAcronym": "MM",
+  "entitySlug": "ministrymotion",
+  "repo": "DardenBCC/ministry-motion-website",
+  "repoClass": "website",
+  "lifecycleTier": "prod",
+  "gcpProject": "studio-4533849994-d6062",
+  "isHipaaCovered": false,
+  "spinePrimitives": [],
+  "spineWaiverReason": "Static public marketing website on Firebase Hosting (ministrymotion-marketing) with standalone Cloud Run central leads intake (ministrymotion-leads) persisting to Firestore and HubSpot.",
+  "ownerAllRowsVerified": true
+}
