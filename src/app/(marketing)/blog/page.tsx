@@ -40,7 +40,7 @@ export default function BlogPage() {
           <div className="max-w-3xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-500/10 border border-violet-500/20 backdrop-blur-sm mb-6">
               <BookOpen className="w-4 h-4 text-violet-400" />
-              <span className="text-sm font-medium text-violet-300">Ministry Motion Blog</span>
+              <span className="text-sm font-medium text-violet-300">MinistryMotion Blog</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl font-bold tracking-tight mb-6 text-white">
@@ -154,7 +154,7 @@ export default function BlogPage() {
             Stay ahead of the conversation
           </h2>
           <p className="text-slate-300 mb-8">
-            Get new articles and Ministry Motion updates delivered directly to your inbox.
+            Get new articles and MinistryMotion updates delivered directly to your inbox.
             Join our beta and be the first to access new features as we publish about them.
           </p>
           <button
@@ -170,14 +170,14 @@ export default function BlogPage() {
       <footer className="py-12 bg-slate-900 border-t border-slate-800 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <img src="/logos/ministry-motion-text-logo-white.svg" alt="Ministry Motion" className="h-8 w-auto" />
+            <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="h-8 w-auto" />
             <nav className="flex flex-wrap items-center gap-6 text-sm text-slate-400">
               <Link href="/solutions/praise-leaders" className="hover:text-white transition-colors">Solutions</Link>
               <Link href="/resources" className="hover:text-white transition-colors">Resources</Link>
               <Link href="/case-studies" className="hover:text-white transition-colors">Case Studies</Link>
               <Link href="/pricing" className="hover:text-white transition-colors">Pricing</Link>
             </nav>
-            <p className="text-sm text-slate-500">© 2026 Ministry Motion. All rights reserved.</p>
+            <p className="text-sm text-slate-500">© 2026 MinistryMotion. All rights reserved.</p>
           </div>
         </div>
       </footer>

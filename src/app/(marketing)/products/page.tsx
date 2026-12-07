@@ -40,7 +40,7 @@ const productPillars = [
     color: 'teal',
     solutionHref: '/solutions/worship-directors',
     solutionLabel: 'See how Worship Directors use these tools',
-    shot: { src: '/app/dashboard.png', alt: 'Ministry Motion dashboard — ministry overview, advancement tracking, and service planning' },
+    shot: { src: '/app/dashboard.png', alt: 'MinistryMotion dashboard — ministry overview, advancement tracking, and service planning' },
     products: [
       {
         name: 'Service Planning',
@@ -112,7 +112,7 @@ const productPillars = [
     color: 'violet',
     solutionHref: '/solutions/praise-leaders',
     solutionLabel: 'See how Praise Leaders use these tools',
-    shot: { src: '/app/vocal-coach.png', alt: 'Ministry Motion AI Vocal Coach — artist emulation and personalized training plans' },
+    shot: { src: '/app/vocal-coach.png', alt: 'MinistryMotion AI Vocal Coach — artist emulation and personalized training plans' },
     products: [
       {
         name: 'AI Vocal Coaching',
@@ -229,7 +229,7 @@ const productPillars = [
     color: 'blue',
     solutionHref: '/solutions/ministries-directors',
     solutionLabel: 'See how Ministries Directors use these tools',
-    shot: { src: '/app/journey.png', alt: 'Ministry Motion journey pipeline — Connect, Grow, Serve, Go discipleship stages' },
+    shot: { src: '/app/journey.png', alt: 'MinistryMotion journey pipeline — Connect, Grow, Serve, Go discipleship stages' },
     products: [
       {
         name: 'Unified Communications',
@@ -301,7 +301,7 @@ const productPillars = [
     color: 'amber',
     solutionHref: '/solutions/leadership',
     solutionLabel: 'See how Church Leadership uses these tools',
-    shot: { src: '/app/analytics.png', alt: 'Ministry Motion Analytics Hub — five-dimension church health radar and composite score' },
+    shot: { src: '/app/analytics.png', alt: 'MinistryMotion Analytics Hub — five-dimension church health radar and composite score' },
     products: [
       {
         name: 'Service Analytics',
@@ -388,7 +388,7 @@ const productPillars = [
     color: 'rose',
     solutionHref: '/solutions/leadership',
     solutionLabel: 'See how AI transforms leadership decisions',
-    shot: { src: '/app/live-analysis.png', alt: 'Ministry Motion live streaming analytics — real-time vocal health alerts and team performance' },
+    shot: { src: '/app/live-analysis.png', alt: 'MinistryMotion live streaming analytics — real-time vocal health alerts and team performance' },
     products: [
       {
         name: 'Vocal Coaching Agents',
@@ -460,7 +460,7 @@ const productPillars = [
     color: 'slate',
     solutionHref: '/solutions/church-admins',
     solutionLabel: 'See how Church Admins use these tools',
-    shot: { src: '/app/dashboard.png', alt: 'Ministry Motion dashboard — people management, roles, and multi-campus governance' },
+    shot: { src: '/app/dashboard.png', alt: 'MinistryMotion dashboard — people management, roles, and multi-campus governance' },
     products: [
       {
         name: 'People Management',
@@ -685,7 +685,7 @@ export default function ProductsPage() {
               Everything works together
             </h2>
             <p className="text-lg text-slate-300">
-              Unlike cobbled-together tools, every Ministry Motion feature shares data seamlessly.
+              Unlike cobbled-together tools, every MinistryMotion feature shares data seamlessly.
               No duplicate entry. No sync issues. No integration headaches.
             </p>
           </div>
@@ -748,10 +748,10 @@ export default function ProductsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2">
-              <img src="/logos/ministry-motion-text-logo-white.svg" alt="Ministry Motion" className="h-8 w-auto" />
+              <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="h-8 w-auto" />
             </div>
             <p className="text-sm text-slate-500">
-              © 2026 Ministry Motion. All rights reserved.
+              © 2026 MinistryMotion. All rights reserved.
             </p>
           </div>
         </div>

@@ -209,7 +209,7 @@ export function BlogPostClient({ slug }: { slug: string }) {
               <div className="flex-1 text-center lg:text-left">
                 <h3 className="text-xl font-bold text-foreground mb-2">Want to see these insights in action?</h3>
                 <p className="text-muted-foreground mb-4">
-                  Ministry Motion turns this research into practical tools for your church. Track discipleship,
+                  MinistryMotion turns this research into practical tools for your church. Track discipleship,
                   prevent disconnection, and grow your ministry.
                 </p>
               </div>

@@ -7,7 +7,7 @@ export const stackAudit: ResourceContent = {
   title: 'Ministry Subscription Stack Audit',
   subtitle: 'Stop paying for five tools that all do the same three things.',
   description:
-    'A downloadable spreadsheet template to document every church software subscription, its cost, core use case, and which Ministry Motion features it overlaps with.',
+    'A downloadable spreadsheet template to document every church software subscription, its cost, core use case, and which MinistryMotion features it overlaps with.',
   audience: 'Church Admins, Executive Pastors',
   extent: 'Spreadsheet template',
   readTime: '10 min',
@@ -34,7 +34,7 @@ Most audits miss tools that have become invisible. Walk through each of these ca
 - **Scheduling & Availability** — volunteer coordination, team calendars, serve reminders (e.g., Planning Center Services, WhenToWork)
 - **Lyrics & Presentation** — on-screen lyrics, lower thirds, slide design (e.g., ProPresenter, EasyWorship, Renewed Vision)
 - **Accounting & Finance** — general ledger, payroll, expense approvals (e.g., QuickBooks, Aplos, Xero)
-- **Singer & Musician Development** — vocal coaching, practice tracks, SATB audio, skill tracking (e.g., Ministry Motion, EarMaster, custom solutions)
+- **Singer & Musician Development** — vocal coaching, practice tracks, SATB audio, skill tracking (e.g., MinistryMotion, EarMaster, custom solutions)
 
 Pull bank and credit card statements for the last twelve months. Flag every recurring charge from a software vendor, even if it looks small. A five-dollar-a-month tool you forgot costs sixty dollars a year and often locks content or data if you cancel without planning.
 
@@ -58,9 +58,9 @@ Pull bank and credit card statements for the last twelve months. Flag every recu
 
 **Renewal Date** — The exact date the subscription renews or the contract expires. If you do not know it, log into the account's billing settings or check the last invoice. Any tool renewing in the next sixty days should be flagged immediately.
 
-**Overlaps With Ministry Motion?** — Yes or No. Ministry Motion covers singer readiness tracking, vocal coaching, practice-track delivery, SATB part generation, service-planning integration, and team communication for worship teams. If another tool on your list does any of those things, mark it Yes.
+**Overlaps With MinistryMotion?** — Yes or No. MinistryMotion covers singer readiness tracking, vocal coaching, practice-track delivery, SATB part generation, service-planning integration, and team communication for worship teams. If another tool on your list does any of those things, mark it Yes.
 
-**Replaceable?** — Yes, Partial, or No. Yes means Ministry Motion (or another tool already on the list) fully covers this function. Partial means there is overlap but one unique capability worth keeping. No means this tool does something no other tool on your list does.
+**Replaceable?** — Yes, Partial, or No. Yes means MinistryMotion (or another tool already on the list) fully covers this function. Partial means there is overlap but one unique capability worth keeping. No means this tool does something no other tool on your list does.
 
 **Notes** — Anything that would matter to the person making the final call: contract lock-in periods, data-export limitations, whether a specific staff member owns the relationship, or whether there is a free tier available.
 
@@ -70,7 +70,7 @@ Pull bank and credit card statements for the last twelve months. Flag every recu
 
 Once every row is filled in, sum the **Annual Cost** column. That is your true annual software spend for worship ministry operations — most leadership teams are surprised by the number.
 
-Next, filter to rows where **Overlaps With Ministry Motion?** is Yes and **Replaceable?** is Yes or Partial. Add up their annual costs. That figure is your **maximum consolidation opportunity** — the amount you could recover by migrating those workflows to a platform you are already paying for.
+Next, filter to rows where **Overlaps With MinistryMotion?** is Yes and **Replaceable?** is Yes or Partial. Add up their annual costs. That figure is your **maximum consolidation opportunity** — the amount you could recover by migrating those workflows to a platform you are already paying for.
 
 Finally, sort by **Renewal Date** ascending. Any tool in the next sixty days that is also marked Replaceable is your immediate action item. Canceling or downgrading before the auto-renewal fires is the fastest way to realize savings without disrupting active workflows.
 
@@ -85,7 +85,7 @@ Present both numbers — total spend and consolidation opportunity — to your e
     { header: 'Billing Cycle', example: 'Monthly' },
     { header: 'Seats / Users', example: '25' },
     { header: 'Renewal Date', example: '2026-08-01' },
-    { header: 'Overlaps With Ministry Motion?', example: 'Yes' },
+    { header: 'Overlaps With MinistryMotion?', example: 'Yes' },
     { header: 'Replaceable?', example: 'Partial' },
     { header: 'Notes', example: 'Choir director manages this account; export songs before canceling' },
   ],

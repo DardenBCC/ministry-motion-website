@@ -140,7 +140,7 @@ export function ResourceDetailClient({ slug }: { slug: string }) {
 
   const handlePrint = () => {
     const html = articleRef.current?.innerHTML ?? '';
-    const header = `<div class="doc-brand">Ministry Motion · ${resource.kind}</div><h1>${resource.title}</h1><p class="doc-sub">${resource.subtitle}</p><p class="doc-meta">${[resource.audience, resource.extent, resource.updated].filter(Boolean).join(' · ')}</p>`;
+    const header = `<div class="doc-brand">MinistryMotion · ${resource.kind}</div><h1>${resource.title}</h1><p class="doc-sub">${resource.subtitle}</p><p class="doc-meta">${[resource.audience, resource.extent, resource.updated].filter(Boolean).join(' · ')}</p>`;
     printHtml(resource.title, header + html);
   };
 
@@ -245,7 +245,7 @@ export function ResourceDetailClient({ slug }: { slug: string }) {
               </RailCard>
             )}
             <RailCard title="Get started">
-              <p className="text-sm text-muted-foreground mb-3">Put this into practice with Ministry Motion.</p>
+              <p className="text-sm text-muted-foreground mb-3">Put this into practice with MinistryMotion.</p>
               <button
                 onClick={openBetaModal}
                 className="w-full px-4 py-2 bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white text-sm font-semibold rounded-lg hover:from-violet-700 hover:to-fuchsia-700 transition-all"
@@ -271,7 +271,7 @@ export function ResourceDetailClient({ slug }: { slug: string }) {
             Ready to put this into practice?
           </h2>
           <p className="text-lg text-slate-300 mb-8">
-            Join the beta to get hands-on with Ministry Motion and every resource as it launches.
+            Join the beta to get hands-on with MinistryMotion and every resource as it launches.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button

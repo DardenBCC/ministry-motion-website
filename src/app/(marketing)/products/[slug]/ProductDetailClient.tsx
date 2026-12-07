@@ -10,10 +10,10 @@ import { AppScreenshot } from '@/components/marketing/AppScreenshot';
 
 // Maps each product to its most representative real app screenshot.
 const PRODUCT_SHOTS: Record<string, { src: string; alt: string }> = {
-  'vocal-coaching': { src: '/app/vocal-coach.png', alt: 'Ministry Motion AI Vocal Coach — artist emulation and personalized training plans' },
-  'analytics': { src: '/app/analytics.png', alt: 'Ministry Motion Analytics Hub — five-dimension church health radar and composite score' },
-  'discipleship': { src: '/app/journey.png', alt: 'Ministry Motion journey pipeline — Connect, Grow, Serve, Go discipleship stages' },
-  'agent-council': { src: '/app/dashboard.png', alt: 'Ministry Motion dashboard — ministry overview with advancement tracking' },
+  'vocal-coaching': { src: '/app/vocal-coach.png', alt: 'MinistryMotion AI Vocal Coach — artist emulation and personalized training plans' },
+  'analytics': { src: '/app/analytics.png', alt: 'MinistryMotion Analytics Hub — five-dimension church health radar and composite score' },
+  'discipleship': { src: '/app/journey.png', alt: 'MinistryMotion journey pipeline — Connect, Grow, Serve, Go discipleship stages' },
+  'agent-council': { src: '/app/dashboard.png', alt: 'MinistryMotion dashboard — ministry overview with advancement tracking' },
 };
 
 export function ProductDetailClient({ slug }: { slug: string }) {

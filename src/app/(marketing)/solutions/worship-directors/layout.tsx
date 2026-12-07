@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 const url = 'https://www.ministrymotion.com/solutions/worship-directors';
 const title = 'Solutions for Worship Directors';
 const description =
-  'Automated post-service scorecards, real-time discipleship pipeline visibility, and a full AI advisory council — operational intelligence for worship directors, from Ministry Motion.';
+  'Automated post-service scorecards, real-time discipleship pipeline visibility, and a full AI advisory council — operational intelligence for worship directors, from MinistryMotion.';
 
 export const metadata: Metadata = {
   title,

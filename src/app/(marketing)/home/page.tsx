@@ -226,7 +226,7 @@ export default function HomePage() {
 
             {/* PW-0: name the mechanism + hated task + relief */}
             <p className="text-xl text-violet-100/80 max-w-2xl mx-auto mb-10 leading-relaxed">
-              WorshipWise watches your service video the way a seasoned worship pastor
+              MinistryMotion watches your service video the way a seasoned worship pastor
               would — scoring transitions, timing, and theme coherence — so you spend
               Monday morning acting on answers, not hunting for them.
             </p>
@@ -277,7 +277,7 @@ export default function HomePage() {
                 step: '01',
                 icon: Video,
                 title: 'Upload or link your service video',
-                desc: 'Paste a YouTube link or upload a recording. WorshipWise handles the rest.',
+                desc: 'Paste a YouTube link or upload a recording. MinistryMotion handles the rest.',
               },
               {
                 step: '02',
@@ -302,7 +302,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-14">
-            <AppScreenshot src="/app/dashboard.png" alt="Ministry Motion service analysis dashboard — insight panel after Sunday service" priority />
+            <AppScreenshot src="/app/dashboard.png" alt="MinistryMotion service analysis dashboard — insight panel after Sunday service" priority />
           </div>
         </div>
       </section>
@@ -432,7 +432,7 @@ export default function HomePage() {
                 Know where every member is on the journey
               </h2>
               <p className="text-lg text-slate-600 mb-8">
-                Beyond worship, Ministry Motion tracks each member's spiritual formation —
+                Beyond worship, MinistryMotion tracks each member's spiritual formation —
                 from first-time visitor through Connect, Grow, Serve, and Go — so your
                 pastoral team always knows who needs a next step and who is ready to lead.
               </p>
@@ -712,7 +712,7 @@ export default function HomePage() {
             Ready to start with a better Monday morning?
           </h2>
           <p className="text-xl text-violet-100 mb-10 max-w-2xl mx-auto">
-            Give WorshipWise a try. Your team will notice the difference.
+            Give MinistryMotion a try. Your team will notice the difference.
           </p>
           {/* TODO(owner): add founder story/bio — MM-11 */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -750,7 +750,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="col-span-2">
               <div className="flex items-center gap-2 mb-4">
-                <img src="/logos/ministry-motion-text-logo-white.svg" alt="Ministry Motion" className="h-8 w-auto" />
+                <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="h-8 w-auto" />
               </div>
               <p className="text-sm text-slate-400 mb-6 max-w-xs">
                 The complete platform for church ministry — built for discipleship, powered by AI.
@@ -795,7 +795,7 @@ export default function HomePage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <p className="text-sm text-slate-500">
-                © 2026 Ministry Motion. All rights reserved.
+                © 2026 MinistryMotion. All rights reserved.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-500">
                 <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>

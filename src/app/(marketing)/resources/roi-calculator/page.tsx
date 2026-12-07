@@ -142,7 +142,7 @@ export default function RoiCalculatorPage() {
           </div>
           <h1 className="text-3xl sm:text-4xl font-bold tracking-tight mb-4 text-white">Church Giving ROI Calculator</h1>
           <p className="text-lg text-slate-300 max-w-2xl">
-            Engaged disciples give far more than casual attenders. See what it&apos;s worth when Ministry Motion
+            Engaged disciples give far more than casual attenders. See what it&apos;s worth when MinistryMotion
             helps move people through your pipeline — and how few it takes to pay for itself.
           </p>
           <div className="flex items-center gap-2 sm:gap-3 mt-7 flex-wrap">
@@ -196,7 +196,7 @@ export default function RoiCalculatorPage() {
               hint="Share of your congregation the platform helps engage each year."
             />
             <NumberField
-              label="Ministry Motion plan"
+              label="MinistryMotion plan"
               value={mmMonthlyCost}
               onChange={setMmMonthlyCost}
               prefix="$"
@@ -225,7 +225,7 @@ export default function RoiCalculatorPage() {
                   {Number.isFinite(r.breakevenMembers) ? r.breakevenMembers : '—'}
                 </span>{' '}
                 {Number.isFinite(r.breakevenMembers) && r.breakevenMembers === 1 ? 'changed life' : 'changed lives'}{' '}
-                pays for Ministry Motion for the entire year.
+                pays for MinistryMotion for the entire year.
               </p>
             </div>
 
