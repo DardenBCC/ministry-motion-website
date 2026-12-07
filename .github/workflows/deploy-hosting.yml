@@ -1,0 +1,54 @@
+name: Deploy to Firebase Hosting
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-hosting-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    name: Build & Deploy to ministrymotion-marketing (studio-4533849994-d6062)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build static export
+        run: npm run build
+
+      - name: Authenticate to Google Cloud (WIF)
+        if: github.event_name != 'pull_request'
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/1089767403917/locations/global/workloadIdentityPools/github/providers/github
+          service_account: mm-deployer@studio-4533849994-d6062.iam.gserviceaccount.com
+
+      - name: Deploy to Firebase Hosting (ministrymotion-marketing)
+        if: github.event_name != 'pull_request'
+        run: npx --yes firebase-tools deploy --only hosting:ministrymotion-marketing --project studio-4533849994-d6062 --non-interactive
