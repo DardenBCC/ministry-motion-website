@@ -34,7 +34,7 @@ Traditional vocal development in a church context is constrained by time. A wors
 
 AI vocal coaching changes this by bringing YIN pitch detection — a signal-processing algorithm originally developed for music analysis — into an accessible interface. YIN works by analyzing the fundamental frequency of a vocal signal with high temporal resolution, which means it can distinguish between a singer who is consistently flat on a specific vowel shape and one who is flat only in the upper passaggio. These are different technique problems requiring different coaching cues.
 
-Ministry Motion's vocal analysis layer processes a singer's recording and generates SATB part assignments using a four-cluster K-means model against extracted pitch data and LPC formant features. The result is a per-singer feedback report that identifies:
+MinistryMotion's vocal analysis layer processes a singer's recording and generates SATB part assignments using a four-cluster K-means model against extracted pitch data and LPC formant features. The result is a per-singer feedback report that identifies:
 
 - Pitch accuracy trends across a song's range map
 - Breath support indicators derived from amplitude envelope analysis
@@ -49,7 +49,7 @@ The ceiling on individual vocal development in a volunteer ministry has historic
 
 The standard rehearsal track workflow — purchasing custom arrangements, waiting on a producer, or paying for studio time — creates a bottleneck that most volunteer teams work around rather than through. Singers learn parts from full mixes, which trains them to lean on the lead vocal rather than internalize their own line.
 
-Ministry Motion's rehearsal track pipeline removes that bottleneck with a three-stage process:
+MinistryMotion's rehearsal track pipeline removes that bottleneck with a three-stage process:
 
 **Stage 1 — Stem Separation.** HTDemucs, an open-source model from Meta Research, isolates vocals, drums, bass, and other instruments from a stereo recording with a signal-to-distortion ratio roughly 40 percent better than earlier separation tools like Spleeter. For vocal coaching purposes, cleaner separation means more accurate pitch data downstream.
 
@@ -63,7 +63,7 @@ The practical outcome is that your soprano section can practice with a track tha
 
 Most worship teams do some version of a post-service debrief: a brief conversation in the hallway, a group text, or a weekly leadership meeting. These conversations are valuable but structurally limited — human memory is selective, and it takes a particularly disciplined culture to surface critical feedback consistently.
 
-The Ministry Motion Service Scorecard applies AI analysis to each service's data and produces a structured assessment across several dimensions:
+The MinistryMotion Service Scorecard applies AI analysis to each service's data and produces a structured assessment across several dimensions:
 
 - **Musical execution** — tempo variance, key accuracy, transition timing
 - **Engagement flow** — how song selection and ordering corresponded to measurable engagement signals
@@ -76,7 +76,7 @@ This creates a feedback loop between preparation and execution that most ministr
 
 ### 4. The Agent Council and the Shepherd Agent
 
-Ministry Motion's Agent Council is a set of 15 specialized AI agents designed to handle discrete operational tasks that typically consume disproportionate amounts of a director's administrative time. Each agent operates within a defined domain — scheduling, communications, music research, member care — and surfaces recommendations rather than taking autonomous action.
+MinistryMotion's Agent Council is a set of 15 specialized AI agents designed to handle discrete operational tasks that typically consume disproportionate amounts of a director's administrative time. Each agent operates within a defined domain — scheduling, communications, music research, member care — and surfaces recommendations rather than taking autonomous action.
 
 For worship teams, the most operationally significant agent is the **Shepherd Agent**, which monitors volunteer health indicators and flags early warning signs of disengagement. The Shepherd Agent tracks:
 
@@ -99,7 +99,7 @@ For a worship director, the Sankey is most useful as a diagnostic tool. If a lar
 
 The **5-dimension church-health radar chart** places the worship ministry's data within a broader congregational health model, measuring across dimensions such as engagement depth, giving participation, ministry involvement, discipleship progression, and community connection. Worship ministry touches all five dimensions — it is one of the highest-touch points in most congregations — which means the radar chart can surface correlations that are otherwise invisible.
 
-The **giving-discipleship correlation analytics** layer adds a particularly useful data stream. Consistent research in church growth literature suggests that financial generosity tends to correlate with deeper relational and spiritual engagement, not the reverse. Ministry Motion's analytics surface these correlations at the individual and cohort level — not to drive giving campaigns, but to help leaders understand where genuine discipleship depth may be developing.
+The **giving-discipleship correlation analytics** layer adds a particularly useful data stream. Consistent research in church growth literature suggests that financial generosity tends to correlate with deeper relational and spiritual engagement, not the reverse. MinistryMotion's analytics surface these correlations at the individual and cohort level — not to drive giving campaigns, but to help leaders understand where genuine discipleship depth may be developing.
 
 ## A Phased 90-Day Implementation Roadmap
 
@@ -140,7 +140,7 @@ The following table is a framework for estimating value, not a guarantee of resu
 | Value Category | What to Measure | How to Estimate |
 |---|---|---|
 | **Director time savings** | Hours per week spent on admin tasks that AI agents now handle | Log your current time on scheduling, communications, and post-service reporting for 2 weeks. Compare after 60 days of AI agent use. |
-| **Tool consolidation** | Monthly spend on tools replaced (scheduling, track production, communications) | List every paid tool your team uses. Identify which functions overlap with Ministry Motion capabilities. |
+| **Tool consolidation** | Monthly spend on tools replaced (scheduling, track production, communications) | List every paid tool your team uses. Identify which functions overlap with MinistryMotion capabilities. |
 | **Rehearsal efficiency** | Average preparation time per service before vs. after rehearsal tracks | Track director and volunteer prep time per setlist for 4 services before and 4 after. |
 | **Volunteer retention** | Annual cost of recruiting and onboarding one new singer | Estimate time investment per new volunteer (audition, training, integration). Multiply by your average annual attrition count. |
 | **Vocal development velocity** | Average time from placement to confident independent performance | Survey section leaders on their subjective assessment of new singer readiness at 30, 60, and 90 days. |
@@ -152,7 +152,7 @@ A realistic framing for most mid-size worship teams (15–40 active volunteers):
 Use this list to track your 90-day launch. Each item corresponds to a specific capability or workflow described above.
 
 1. Complete full volunteer roster audit — voice parts, contact info, tenure documented for all active singers
-2. Integrate scheduling data source (Planning Center or manual import) with Ministry Motion
+2. Integrate scheduling data source (Planning Center or manual import) with MinistryMotion
 3. Establish baseline Service Scorecard by running analysis on at least 3 recorded services
 4. Complete initial vocal assessments for 50 percent or more of active volunteers
 5. Enable Shepherd Agent in monitoring-only mode and define the review cadence with leadership

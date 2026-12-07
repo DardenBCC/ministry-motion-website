@@ -30,7 +30,7 @@ This does not mean you should stop tracking attendance and offerings. It means y
 
 ## The 5-Dimension Church Health Framework
 
-Ministry Motion's church-health radar chart organizes congregational vitality into five dimensions. Each dimension is independently scored so a board can see at a glance which areas are thriving and which need intentional attention. The radar chart makes pattern recognition visual — a healthy congregation produces a roughly balanced pentagon; a congregation under stress shows spikes in some areas and collapse in others.
+MinistryMotion's church-health radar chart organizes congregational vitality into five dimensions. Each dimension is independently scored so a board can see at a glance which areas are thriving and which need intentional attention. The radar chart makes pattern recognition visual — a healthy congregation produces a roughly balanced pentagon; a congregation under stress shows spikes in some areas and collapse in others.
 
 | Dimension | What It Measures | Key Data Inputs |
 |-----------|-----------------|-----------------|
@@ -48,7 +48,7 @@ One common mistake boards make when they first encounter this framework is treat
 
 ## Reading the Journey Sankey Visualization
 
-The Journey Sankey is the most powerful diagnostic tool in a Ministry Motion church-health report because it makes the flow of human lives visible. It renders your entire active membership base as a stream of people moving through defined lifecycle stages: **Guest → Connected → Growing → Serving → Multiplying**, with a sixth category for **Stalled** members who have not progressed in 180 days.
+The Journey Sankey is the most powerful diagnostic tool in a MinistryMotion church-health report because it makes the flow of human lives visible. It renders your entire active membership base as a stream of people moving through defined lifecycle stages: **Guest → Connected → Growing → Serving → Multiplying**, with a sixth category for **Stalled** members who have not progressed in 180 days.
 
 The width of each band in the Sankey is proportional to the number of people at that stage. The connections between stages show movement — how many people transitioned from Guest to Connected last quarter, how many Growing members moved into Serving, and critically, how many people fell off the pipeline entirely.
 
@@ -68,7 +68,7 @@ Stalled patterns tend to cluster in recognizable shapes. A bulge in the Connecte
 
 ## The Giving–Discipleship Correlation
 
-One of the most compelling data stories you can bring to a finance committee is the giving–discipleship correlation. Ministry Motion calculates this by cross-referencing each member's giving history against their discipleship engagement score — a composite of course activity, assessment completions, and practice participation tracked through the platform's engagement scoring engine.
+One of the most compelling data stories you can bring to a finance committee is the giving–discipleship correlation. MinistryMotion calculates this by cross-referencing each member's giving history against their discipleship engagement score — a composite of course activity, assessment completions, and practice participation tracked through the platform's engagement scoring engine.
 
 The correlation is almost always positive: members who are actively engaged in discipleship pathways give more frequently, at higher amounts, and continue giving during periods of church stress. This is not a manipulation tactic. It is a data-confirmed expression of the theological principle that transformed people express generosity differently than nominal attenders.
 

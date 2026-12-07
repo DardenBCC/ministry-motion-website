@@ -5,8 +5,8 @@ export const contextualVocalDevelopment: ResourceContent = {
   kind: 'Guide',
   iconKey: 'mic',
   title: 'Contextually Relevant Vocal Development for Worship Teams',
-  subtitle: 'Why a single pitch-accuracy score is a vanity metric — what mastery actually measures, why the worship context changes the definition of "good," and how Ministry Motion is built to measure both the voice and the ensemble.',
-  description: 'The complete argument for measuring what actually makes a worship singer better: coordination over accuracy, the ensemble over the soloist, and readiness tied to the church’s real service — grounded in Ministry Motion’s DSP.',
+  subtitle: 'Why a single pitch-accuracy score is a vanity metric — what mastery actually measures, why the worship context changes the definition of "good," and how MinistryMotion is built to measure both the voice and the ensemble.',
+  description: 'The complete argument for measuring what actually makes a worship singer better: coordination over accuracy, the ensemble over the soloist, and readiness tied to the church’s real service — grounded in MinistryMotion’s DSP.',
   audience: 'Worship Directors, Praise Leaders, Vocal Coaches',
   extent: '30 pages',
   readTime: '25 min read',
@@ -15,7 +15,7 @@ export const contextualVocalDevelopment: ResourceContent = {
 
 That number answers one narrow question — *how closely did your pitch track a reference melody?* — and then quietly presents itself as the answer to a much larger one: *are you becoming a better singer?* Those are not the same question. A voice can score high and be underdeveloped. A masterful voice can score "wrong." And no accuracy percentage, however precise, can see the thing that actually matters in a worship team: whether a person can sing beautifully **with the people standing next to them**, in the specific service they are preparing to lead.
 
-This paper makes the full argument. It covers why the karaoke score is a vanity metric, what vocal mastery actually consists of, why singing in worship changes the definition of "good," and how Ministry Motion is built — on real signal processing, not a single scoreboard — to measure the coordination and the ensemble that solo singing apps structurally cannot serve.
+This paper makes the full argument. It covers why the karaoke score is a vanity metric, what vocal mastery actually consists of, why singing in worship changes the definition of "good," and how MinistryMotion is built — on real signal processing, not a single scoreboard — to measure the coordination and the ensemble that solo singing apps structurally cannot serve.
 
 ## Part I — The Vanity Metric Problem
 
@@ -105,29 +105,29 @@ Finally, a worship vocalist is not performing for evaluation; they are **leading
 
 Put the worship context together and the picture is unambiguous: the most important questions in worship singing — *am I in tune with the person next to me? is my section blending or splitting? am I balanced, and am I leading?* — are all **relative and ensemble-bound.** They are exactly the questions a solo-only, single-score app is structurally incapable of asking.
 
-## Part IV — How Ministry Motion Measures It
+## Part IV — How MinistryMotion Measures It
 
-The gap is now clear. The industry measures a soloist against a track and reports one number. Worship needs the coordination measured honestly and the ensemble measured at all. Ministry Motion is built around that gap — not with a bigger scoreboard, but with real signal processing pointed at the right questions.
+The gap is now clear. The industry measures a soloist against a track and reports one number. Worship needs the coordination measured honestly and the ensemble measured at all. MinistryMotion is built around that gap — not with a bigger scoreboard, but with real signal processing pointed at the right questions.
 
-Everything below is grounded in the actual DSP the platform runs. Where a capability describes how Ministry Motion *approaches* worship-vocal development — real-time scored blend, a diagnostic coach that reasons across dimensions, readiness tied to a live set — that is stated as what the platform is built for and how it thinks about the problem, not a button that ships a finished verdict.
+Everything below is grounded in the actual DSP the platform runs. Where a capability describes how MinistryMotion *approaches* worship-vocal development — real-time scored blend, a diagnostic coach that reasons across dimensions, readiness tied to a live set — that is stated as what the platform is built for and how it thinks about the problem, not a button that ships a finished verdict.
 
 ### The signal foundation
 
-**Pitch detection with YIN and aubio.** Ministry Motion analyzes vocal audio with the YIN algorithm (via the aubio library), which estimates fundamental frequency with high temporal resolution. That resolution is what makes the *right* measurements possible: not a crude "in the window / out of the window" tally, but the trajectory of a pitch over time — where its center actually sits on a sustain, and the rate and extent of a vibrato oscillating at its healthy **5–7 Hz.** The same signal supports the crucial unaccompanied test: ask a singer to produce a pitch with no reference sounding, and measure whether they generated it — audiation, not tracking.
+**Pitch detection with YIN and aubio.** MinistryMotion analyzes vocal audio with the YIN algorithm (via the aubio library), which estimates fundamental frequency with high temporal resolution. That resolution is what makes the *right* measurements possible: not a crude "in the window / out of the window" tally, but the trajectory of a pitch over time — where its center actually sits on a sustain, and the rate and extent of a vibrato oscillating at its healthy **5–7 Hz.** The same signal supports the crucial unaccompanied test: ask a singer to produce a pitch with no reference sounding, and measure whether they generated it — audiation, not tracking.
 
-**Formant analysis with LPC.** Linear predictive coding estimates the resonant structure of the voice — the formants — which is how Ministry Motion reasons about *how the sound is produced* rather than only which pitch came out. This is the path to resonance and the singer's formant near **2.4–3.6 kHz**: the ring that a solo scorer is blind to, and — read the other direction — the projection a blended section needs to rein in.
+**Formant analysis with LPC.** Linear predictive coding estimates the resonant structure of the voice — the formants — which is how MinistryMotion reasons about *how the sound is produced* rather than only which pitch came out. This is the path to resonance and the singer's formant near **2.4–3.6 kHz**: the ring that a solo scorer is blind to, and — read the other direction — the projection a blended section needs to rein in.
 
 **SATB clustering with K-means.** A four-cluster K-means model organizes extracted pitch and formant features into voice-part groupings (soprano, alto, tenor, bass). This is the platform's native fluency in the thing worship actually is: **parts and sections,** not a queue of unrelated soloists. It is the substrate for section-level questions — is this alto line balanced, is this section tuning together — that only exist because the system thinks in ensembles.
 
-**Blend compatibility analysis.** Building on the pitch and formant features, Ministry Motion analyzes how voices sit *together* — the relative, ensemble-level property that is the heart of the worship need. This is the dimension the entire consumer market skips because a solo app has no second voice to compare against. It is the one Ministry Motion is built to center.
+**Blend compatibility analysis.** Building on the pitch and formant features, MinistryMotion analyzes how voices sit *together* — the relative, ensemble-level property that is the heart of the worship need. This is the dimension the entire consumer market skips because a solo app has no second voice to compare against. It is the one MinistryMotion is built to center.
 
-**Separation and transcription with HTDemucs and WhisperX.** To tie all of this to the church's *actual* service, Ministry Motion uses HTDemucs to separate a real recording into stems and WhisperX to transcribe and align lyrics with word-level timing. That means analysis and practice can be anchored to the specific arrangement a team is preparing — the real key, the real parts, the real service — rather than a generic library track. This is what "contextually relevant" means in practice: the measurement is about *your* Sunday, not a stock melody.
+**Separation and transcription with HTDemucs and WhisperX.** To tie all of this to the church's *actual* service, MinistryMotion uses HTDemucs to separate a real recording into stems and WhisperX to transcribe and align lyrics with word-level timing. That means analysis and practice can be anchored to the specific arrangement a team is preparing — the real key, the real parts, the real service — rather than a generic library track. This is what "contextually relevant" means in practice: the measurement is about *your* Sunday, not a stock melody.
 
 ### How the pieces answer the right questions
 
 The point of this stack is not that it detects pitch — everyone detects pitch. The point is *where it aims.* YIN's precise trajectory lets the platform measure center-pitch intonation and healthy vibrato instead of penalizing them. LPC formants let it reason about resonance and production, the qualities accuracy is blind to, and — critically — about the projection-versus-blend trade that inverts between soloist and section. K-means SATB clustering and blend analysis let it ask the *relative* questions — in tune with each other, blended, balanced — that define worship singing and that no solo scoreboard can pose. And HTDemucs plus WhisperX bind the whole thing to the service the team is really leading.
 
-That is the shape of Ministry Motion's approach to vocal development: measure the **coordination** honestly, measure the **ensemble** at all, and tie **readiness** to the real set — a diagnostic that tells a singer and a director what to actually work on next, not a percentage that flatters the timid and punishes the free.
+That is the shape of MinistryMotion's approach to vocal development: measure the **coordination** honestly, measure the **ensemble** at all, and tie **readiness** to the real set — a diagnostic that tells a singer and a director what to actually work on next, not a percentage that flatters the timid and punishes the free.
 
 ## Practice as Formation, Not a Streak
 
@@ -135,7 +135,7 @@ There is a quieter reason all of this matters. A vanity score turns practice int
 
 Development framed as **coordination and service** is different. A volunteer working on their passaggio so their voice is free, learning to tune into the person beside them so the section rings, growing their range safely so they can serve the songs the church actually sings — that is practice as formation. It is the slow, unglamorous, deeply worthwhile shaping of a person who has said yes to leading others in worship. It compounds. And it is stewardship of two things at once: the voice they were given, and the congregation they are helping to lead.
 
-The right measurement serves that. It is honest about where a singer is, specific about what comes next, and — uniquely, in a market full of solo scoreboards — able to see the team. That is the space Ministry Motion is built for: **contextually relevant vocal results for worship teams** — measuring what actually makes a worship singer better, in the ensemble and the service that solo singing apps were never designed to serve.
+The right measurement serves that. It is honest about where a singer is, specific about what comes next, and — uniquely, in a market full of solo scoreboards — able to see the team. That is the space MinistryMotion is built for: **contextually relevant vocal results for worship teams** — measuring what actually makes a worship singer better, in the ensemble and the service that solo singing apps were never designed to serve.
 
 *Curious where your team stands today? The Worship Team AI Readiness Assessment is a short, honest starting point — and the fastest way to see how contextual, ensemble-aware measurement would fit your ministry.*`,
 };

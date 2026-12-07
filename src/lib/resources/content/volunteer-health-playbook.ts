@@ -11,7 +11,7 @@ export const volunteerHealthPlaybook: ResourceContent = {
   extent: '18 pages',
   readTime: '15 min read',
   updated: 'June 2026',
-  body: `Worship ministry volunteers are among the most committed people in any congregation. They rehearse, they prepare, they serve — Sunday after Sunday, often without the recognition that full-time staff receive. That same dedication, left unattended, is precisely what makes them vulnerable to burnout. This guide walks through how to recognize the early warning signs, how Ministry Motion helps you surface those signals before they reach a breaking point, and how to respond as a shepherd, not just a manager.
+  body: `Worship ministry volunteers are among the most committed people in any congregation. They rehearse, they prepare, they serve — Sunday after Sunday, often without the recognition that full-time staff receive. That same dedication, left unattended, is precisely what makes them vulnerable to burnout. This guide walks through how to recognize the early warning signs, how MinistryMotion helps you surface those signals before they reach a breaking point, and how to respond as a shepherd, not just a manager.
 
 ## The Real Cost of Worship-Team Burnout
 
@@ -38,13 +38,13 @@ Burnout rarely announces itself. It accumulates through small behavioral shifts 
 
 No single data point in this table constitutes a diagnosis. What matters is the **pattern across time** — and that is exactly where a data-informed approach pays off.
 
-## How Ministry Motion Surfaces These Signals
+## How MinistryMotion Surfaces These Signals
 
-Ministry Motion tracks the member journey from first engagement through long-term serving and provides two complementary tools for monitoring volunteer health: the Shepherd Agent and the engagement scoring system.
+MinistryMotion tracks the member journey from first engagement through long-term serving and provides two complementary tools for monitoring volunteer health: the Shepherd Agent and the engagement scoring system.
 
 ### The Shepherd Agent
 
-The Shepherd Agent is one of the 15 specialized AI agents in Ministry Motion's Agent Council. Where other agents focus on scheduling optimization, song catalog management, or worship planning, the Shepherd Agent is dedicated entirely to **member care and volunteer wellbeing**.
+The Shepherd Agent is one of the 15 specialized AI agents in MinistryMotion's Agent Council. Where other agents focus on scheduling optimization, song catalog management, or worship planning, the Shepherd Agent is dedicated entirely to **member care and volunteer wellbeing**.
 
 The Shepherd Agent continuously monitors the behavioral patterns attached to each volunteer's profile — attendance streaks, response times, schedule acceptance rates, and trajectory changes in engagement scoring. It does not evaluate people. It surfaces patterns.
 
@@ -54,7 +54,7 @@ The alert is not an accusation or a prediction. It is a **prompt for a human con
 
 ### Attendance Monitoring
 
-Attendance monitoring in Ministry Motion goes beyond checking whether someone showed up. The system tracks:
+Attendance monitoring in MinistryMotion goes beyond checking whether someone showed up. The system tracks:
 
 - **Scheduled vs. served rate** — the percentage of accepted assignments a volunteer actually fulfilled over a rolling window
 - **Advance cancellation vs. day-of cancellation** — a shift from planned absences to last-minute drops is a meaningful behavioral change
@@ -82,7 +82,7 @@ When a signal surfaces — whether from the Shepherd Agent, from your own observ
 
 4. **Offer a voluntary schedule reduction.** If they share that they are feeling stretched, normalize rest. "Would it help to serve every other week for a season?" Make clear this is not a demotion — it is permission to breathe. Some volunteers have never felt safe saying they need less. Your invitation is the gift.
 
-5. **Assign a peer check-in.** For volunteers who respond better to peer relationships than to authority figures, ask a trusted team leader to stay connected. This is not surveillance — it is pastoral community. Document in Ministry Motion that a check-in relationship is active.
+5. **Assign a peer check-in.** For volunteers who respond better to peer relationships than to authority figures, ask a trusted team leader to stay connected. This is not surveillance — it is pastoral community. Document in MinistryMotion that a check-in relationship is active.
 
 6. **Formalize a sabbatical.** If the volunteer indicates they need a more extended break, help them take it gracefully. Document the sabbatical in the member profile, set a follow-up reminder for 6–8 weeks out, and keep them in the community loop (team updates, prayer requests) so the separation does not become severance.
 
@@ -94,13 +94,13 @@ When a signal surfaces — whether from the Shepherd Agent, from your own observ
 
 Individual interventions help, but the deeper goal is a culture where burnout is the exception rather than the norm. That requires structural decisions, not just pastoral ones.
 
-**Build rotation into your scheduling philosophy.** If your team has enough musicians to rotate soloists, do it — even when certain people are "better." Overreliance on your most capable volunteers is a structural burnout driver. Ministry Motion's scheduling tools let you set serving frequency caps per role, so no one is automatically loaded simply because they are available.
+**Build rotation into your scheduling philosophy.** If your team has enough musicians to rotate soloists, do it — even when certain people are "better." Overreliance on your most capable volunteers is a structural burnout driver. MinistryMotion's scheduling tools let you set serving frequency caps per role, so no one is automatically loaded simply because they are available.
 
 **Normalize rest publicly.** When a team member takes a planned sabbatical and returns renewed, celebrate it. When you announce your vacation from the pulpit, mention that rest is obedience. The team is listening. If rest is only for other people, the implicit message is that serving means never stopping.
 
 **Create a recognition rhythm that is not performance-based.** Recognition that only goes to the musician who played the best solo reinforces performance pressure. Build practices that celebrate faithfulness, growth, and behind-the-scenes contributions: sound techs, set-up crews, vocal section leaders who spend extra time mentoring newer singers.
 
-**Use the member journey pipeline to track milestone moments.** Ministry Motion's member journey pipeline surfaces moments worth celebrating — first anniversary on the team, completion of a training module, transition to a new role. These milestones are visible in member profiles and can be used to trigger a personal note or public acknowledgment from leadership.
+**Use the member journey pipeline to track milestone moments.** MinistryMotion's member journey pipeline surfaces moments worth celebrating — first anniversary on the team, completion of a training module, transition to a new role. These milestones are visible in member profiles and can be used to trigger a personal note or public acknowledgment from leadership.
 
 **Invest in team community beyond Sunday.** Volunteers who have deep relational roots in the team are significantly more resilient to burnout. A shared meal, a brief team devotional before rehearsal, a group message thread that exists for non-scheduling conversation — these micro-investments accumulate into a community that people do not want to leave even in hard seasons.
 

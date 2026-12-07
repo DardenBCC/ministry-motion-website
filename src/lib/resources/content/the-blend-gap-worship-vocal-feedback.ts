@@ -48,19 +48,19 @@ Step back and the shape is clear. The questions that actually determine whether 
 
 None of these are answerable by comparing one voice to one track. And these are not edge cases — they are the daily reality of every worship team, praise section, and choir. The core need of the entire worship and harmony world is a **measured, relative, ensemble-aware** feedback loop, and the market has left it wide open.
 
-## What Ministry Motion is built for
+## What MinistryMotion is built for
 
-This gap is the reason Ministry Motion's vocal work is built the way it is. From the signal foundation up, it is designed to think in **parts and sections**, not in isolated soloists.
+This gap is the reason MinistryMotion's vocal work is built the way it is. From the signal foundation up, it is designed to think in **parts and sections**, not in isolated soloists.
 
-A four-cluster K-means model organizes extracted pitch and formant features into voice-part groupings — soprano, alto, tenor, bass — so the platform is natively fluent in the thing worship actually is: an **ensemble.** On top of that, blend-compatibility analysis examines how voices sit *together* — the relative, ensemble-level property that every solo app skips because it has no second voice to compare against. Formant analysis (via linear predictive coding) lets the platform reason about resonance and the singer's formant near **2.4–3.6 kHz** — which means it can see the projection-versus-blend trade-off directly: the ring you would coach up in a soloist and rein in within a section. And because Ministry Motion separates and transcribes real service recordings (with HTDemucs and WhisperX), the blend question can be anchored to the **actual arrangement your team is preparing** — the real key, the real parts, this Sunday — not a stock library track.
+A four-cluster K-means model organizes extracted pitch and formant features into voice-part groupings — soprano, alto, tenor, bass — so the platform is natively fluent in the thing worship actually is: an **ensemble.** On top of that, blend-compatibility analysis examines how voices sit *together* — the relative, ensemble-level property that every solo app skips because it has no second voice to compare against. Formant analysis (via linear predictive coding) lets the platform reason about resonance and the singer's formant near **2.4–3.6 kHz** — which means it can see the projection-versus-blend trade-off directly: the ring you would coach up in a soloist and rein in within a section. And because MinistryMotion separates and transcribes real service recordings (with HTDemucs and WhisperX), the blend question can be anchored to the **actual arrangement your team is preparing** — the real key, the real parts, this Sunday — not a stock library track.
 
-That is the design intent: a feedback loop that measures the ensemble, not just the individual — how a section tunes to itself, whether voices blend, whether the person beside you is in tune with you — tied to the service you are really leading. It is how Ministry Motion approaches worship vocals, and it is deliberately aimed at the one question the rest of the market cannot ask.
+That is the design intent: a feedback loop that measures the ensemble, not just the individual — how a section tunes to itself, whether voices blend, whether the person beside you is in tune with you — tied to the service you are really leading. It is how MinistryMotion approaches worship vocals, and it is deliberately aimed at the one question the rest of the market cannot ask.
 
 ## The space that is wide open
 
 There is something fitting about this being the gap. Worship was never meant to be a stage of soloists; it is a body of people lifting one sound together. The tools built for solo performance were always going to miss it, because they were built to measure a person alone — and blend, section tuning, "am I in tune with the one next to me," only exist between people.
 
-That is the unique space: **contextually relevant results for worship teams** — the ensemble measured, the relative questions answered, readiness tied to the real set. It is the core need of the entire worship and choral world, no consumer app touches it, and it is exactly what Ministry Motion's SATB and blend work is built to serve.
+That is the unique space: **contextually relevant results for worship teams** — the ensemble measured, the relative questions answered, readiness tied to the real set. It is the core need of the entire worship and choral world, no consumer app touches it, and it is exactly what MinistryMotion's SATB and blend work is built to serve.
 
 *Want to see where your sections actually stand? The Worship Team AI Readiness Assessment is a short, honest first step toward measuring the thing that matters most — how your team sounds together.*`,
 };

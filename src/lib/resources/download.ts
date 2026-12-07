@@ -80,7 +80,7 @@ export function printHtml(title: string, bodyHtml: string) {
   .doc-footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid #e5e5e5; font-family: -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11px; color: #999; }
   blockquote { border-left: 3px solid #6d28d9; margin: 16px 0; padding: 4px 16px; color: #444; font-style: italic; }
 </style></head><body>${bodyHtml}
-<div class="doc-footer">© 2026 Ministry Motion · ministrymotion.app · This document was generated from ministrymotion resources.</div>
+<div class="doc-footer">© 2026 MinistryMotion · ministrymotion.app · This document was generated from ministrymotion resources.</div>
 </body></html>`);
   win.document.close();
   win.focus();

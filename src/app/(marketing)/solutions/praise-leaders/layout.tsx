@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 const url = 'https://www.ministrymotion.com/solutions/praise-leaders';
 const title = 'Solutions for Praise Leaders';
 const description =
-  'AI rehearsal-track generation, ensemble blend analysis, and personal vocal coaching — the tools praise leaders use to build a genuinely excellent worship team with Ministry Motion.';
+  'AI rehearsal-track generation, ensemble blend analysis, and personal vocal coaching — the tools praise leaders use to build a genuinely excellent worship team with MinistryMotion.';
 
 export const metadata: Metadata = {
   title,

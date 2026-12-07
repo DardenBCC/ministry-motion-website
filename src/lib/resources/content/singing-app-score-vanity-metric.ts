@@ -67,7 +67,7 @@ Notice what these have in common: each one gives a singer a **direction**, not a
 
 Everything above is true for any singer. It matters more in worship, because a worship vocalist is almost never singing alone — and the most important questions are **relative** ones a solo app cannot even ask: *Am I in tune with the person next to me? Is my section blending or splitting? Am I leading the room, or just performing at it?*
 
-A guide-track percentage compares one voice to one fixed reference. It has no way to represent an ensemble, a section, or a blend. Yet that relative, ensemble-bound reality is the entire worship-team context — and it is exactly what Ministry Motion is built to measure: the coordination that makes a singer free, and the ensemble questions that make a worship team *ring together*, tied to the service the team is actually leading.
+A guide-track percentage compares one voice to one fixed reference. It has no way to represent an ensemble, a section, or a blend. Yet that relative, ensemble-bound reality is the entire worship-team context — and it is exactly what MinistryMotion is built to measure: the coordination that makes a singer free, and the ensemble questions that make a worship team *ring together*, tied to the service the team is actually leading.
 
 There is a quieter point here too. What you measure is what your singers will practice. Hand a volunteer a score that rewards timid, dependent tracking, and — because people optimize for the number in front of them — that is what you will grow. Framed instead as coordination and service, practice becomes **formation**: a singer growing freer and more useful to the people they lead, not a streak to protect. That is a far better thing to build a team on.
 
