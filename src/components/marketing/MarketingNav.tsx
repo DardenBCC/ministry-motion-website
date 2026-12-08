@@ -39,7 +39,8 @@ export function MarketingNav({ currentPage: _currentPage, onBetaSignupClick: _on
             <div className="container mx-auto flex h-14 items-center px-4">
                 <div className="mr-4 flex flex-shrink-0">
                     <Link href="/" className="mr-6 flex items-center space-x-2">
-                        <span className="font-bold whitespace-nowrap text-lg text-foreground">MinistryMotion</span>
+                        <img src="/logos/ministry-motion-text-logo.svg" alt="MinistryMotion" className="h-8 w-auto dark:hidden" />
+                        <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="hidden h-8 w-auto dark:block" />
                     </Link>
                 </div>
                 <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">

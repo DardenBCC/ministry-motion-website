@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 import {
   Mic2, Users, Calendar, BarChart3, MessageSquare, Sparkles,
   Check, Headphones, BookOpen, Heart, Music, ChevronRight,
-  Zap, Target, TrendingUp, Shield, Clock, Globe, Layers, Radio,
+  Zap, Target, TrendingUp, Shield, Clock, Globe, Layers,
   Brain, Video, ArrowRight, Church, Star, Award, Flame, Volume2,
   AudioWaveform, GitCompare, Gauge
 } from 'lucide-react';
@@ -219,6 +219,7 @@ export default function LandingPage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left: Copy */}
             <div>
+              <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="h-10 w-auto mb-5" />
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-500/10 border border-violet-500/20 backdrop-blur-sm mb-8">
                 <Sparkles className="w-4 h-4 text-violet-400" />
                 <span className="text-sm font-medium text-violet-200">The AI-Native Worship Platform</span>
@@ -916,8 +917,7 @@ export default function LandingPage() {
           <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
             <div className="col-span-2">
               <div className="flex items-center gap-2 mb-4">
-                <Radio className="w-6 h-6 text-violet-400" />
-                <span className="text-lg font-bold">MinistryMotion</span>
+                <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="h-8 w-auto" />
               </div>
               <p className="text-sm text-slate-400 mb-6 max-w-xs">
                 The AI-native worship platform. Built for the church, powered by 15 specialized AI agents.
