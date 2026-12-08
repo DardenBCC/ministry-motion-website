@@ -6,8 +6,9 @@ export function MarketingFooter() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-16">
           <div className="col-span-2 lg:col-span-2">
-            <Link href="/" className="inline-block text-xl font-bold text-foreground mb-6">
-              MinistryMotion<span className="text-violet-500">.</span>
+            <Link href="/" className="inline-flex items-center mb-6">
+              <img src="/logos/ministry-motion-text-logo.svg" alt="MinistryMotion" className="h-8 w-auto dark:hidden" />
+              <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="hidden h-8 w-auto dark:block" />
             </Link>
             {/* MM-7: Outcome-focused description; no agent-count badge */}
             <p className="max-w-sm mb-6 leading-relaxed">

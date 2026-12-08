@@ -211,6 +211,7 @@ export default function HomePage() {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="max-w-4xl mx-auto text-center">
+            <img src="/logos/ministry-motion-text-logo-white.svg" alt="MinistryMotion" className="h-10 w-auto mx-auto mb-5" />
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-violet-500/10 border border-violet-500/20 backdrop-blur-sm mb-8">
               <Sparkles className="w-4 h-4 text-violet-400" />
               <span className="text-sm font-medium text-violet-200">lift everyone who cares</span>
