@@ -15,10 +15,15 @@ function getDb() {
   return firestoreInstance;
 }
 
+function isValidEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
 function sendJson(res, status, payload) {
   res.writeHead(status, {
     'content-type': 'application/json; charset=utf-8',
     'cache-control': 'no-store',
+    'access-control-allow-origin': '*',
   });
   res.end(JSON.stringify(payload));
 }
@@ -137,6 +142,12 @@ async function handleLeadsPost(req, res) {
   if (!body || typeof body !== 'object' || Array.isArray(body)) {
     return sendJson(res, 400, { success: false, error: 'Invalid request body — expected JSON.' });
   }
+
+  const email = typeof body.email === 'string' ? body.email.trim() : '';
+  if (!email || !isValidEmail(email)) {
+    return sendJson(res, 400, { success: false, error: 'Please enter a valid email address.' });
+  }
+  body.email = email;
 
   const smsConsent = body.smsConsent === true;
   body.smsConsent = smsConsent;
@@ -284,6 +295,15 @@ async function handleLeadsPost(req, res) {
 
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || '/', 'http://localhost');
+  if (req.method === 'OPTIONS') {
+    res.writeHead(204, {
+      'access-control-allow-origin': '*',
+      'access-control-allow-methods': 'POST, OPTIONS',
+      'access-control-allow-headers': 'Content-Type',
+      'cache-control': 'no-store',
+    });
+    return res.end();
+  }
   if (req.method === 'GET' && url.pathname === '/health') {
     return sendJson(res, 200, { ok: true, service: 'ministrymotion-leads' });
   }
