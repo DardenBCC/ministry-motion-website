@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'MinistryMotion - lift everyone who cares',
     description: 'Plan services, develop your team with AI, analyze performance, and unify communications. The complete worship ministry platform.',
     type: 'website',
+    images: [{ url: '/app/dashboard.png', width: 2880, height: 1800, alt: 'MinistryMotion Worship Ministry Platform' }],
   },
 };
 

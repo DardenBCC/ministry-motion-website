@@ -7,12 +7,13 @@ import { getAllResourceSlugs } from '@/lib/resources';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.ministrymotion.com';
+  const baseUrl = 'https://ministrymotion.com';
   const now = new Date();
 
   // Static / hand-maintained routes.
   const staticRoutes = [
     '',
+    '/home',
     '/pricing',
     '/compare',
     '/products',

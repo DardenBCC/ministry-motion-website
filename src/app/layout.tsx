@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Inter, Poppins } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
+import { StructuredData } from '@/components/structured-data';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -23,13 +24,14 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.ministrymotion.com'),
+  metadataBase: new URL('https://ministrymotion.com'),
   title: {
     default: 'MinistryMotion - lift everyone who cares',
     template: '%s | MinistryMotion',
   },
   description:
     'The complete platform for worship ministry. Plan services, develop your team with AI vocal coaching, analyze performance, and unify communications — all in one place.',
+  alternates: { canonical: '/' },
   keywords: [
     'worship team management',
     'AI vocal coaching',
@@ -45,14 +47,24 @@ export const metadata: Metadata = {
     description:
       'Plan services, develop your team with AI, analyze performance, and unify communications. The complete worship ministry platform.',
     type: 'website',
+    url: 'https://ministrymotion.com',
     siteName: 'MinistryMotion',
     locale: 'en_US',
+    images: [
+      {
+        url: '/app/dashboard.png',
+        width: 2880,
+        height: 1800,
+        alt: 'MinistryMotion Worship Ministry Platform',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'MinistryMotion',
     description:
       'The complete platform for worship ministry. AI-powered vocal coaching, service planning, and team development.',
+    images: ['/app/dashboard.png'],
   },
   robots: {
     index: true,
@@ -85,6 +97,7 @@ export default function RootLayout({
         )}
         suppressHydrationWarning
       >
+        <StructuredData />
         {children}
         <script
           dangerouslySetInnerHTML={{
