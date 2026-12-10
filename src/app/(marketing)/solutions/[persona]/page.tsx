@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ persona: 
   const { persona } = await params;
   const solution = getSolutionBySlug(persona);
   if (!solution) return {};
-  const url = `https://www.ministrymotion.com/solutions/${persona}`;
+  const url = `https://ministrymotion.com/solutions/${persona}`;
   return {
     title: solution.title,
     description: solution.description,
@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ persona: 
       description: solution.description,
       url,
       type: 'article',
+      images: ['/app/dashboard.png'],
     },
   };
 }

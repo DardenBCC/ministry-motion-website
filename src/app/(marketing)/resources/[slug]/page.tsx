@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const resource = getResourceBySlug(slug);
   if (!resource) return {};
-  const url = `https://www.ministrymotion.com/resources/${slug}`;
+  const url = `https://ministrymotion.com/resources/${slug}`;
   return {
     title: resource.title,
     description: resource.description,
@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: resource.description,
       url,
       type: 'article',
+      images: ['/app/dashboard.png'],
     },
   };
 }

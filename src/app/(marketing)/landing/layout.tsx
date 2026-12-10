@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     'SATB blend analysis',
     'worship rehearsal tools',
   ],
+  alternates: { canonical: '/landing' },
   openGraph: {
     title: 'MinistryMotion — See Every Voice. Grow Every Member.',
     description:
@@ -21,12 +22,14 @@ export const metadata: Metadata = {
     type: 'website',
     url: 'https://ministrymotion.com/landing',
     siteName: 'MinistryMotion',
+    images: [{ url: '/app/dashboard.png', width: 2880, height: 1800, alt: 'MinistryMotion Worship Ministry Platform' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'MinistryMotion — AI-Powered Worship Ministry Platform',
     description:
       'Real-time vocal analysis, 6 AI agents, and gamified discipleship. The platform worship ministries have been waiting for.',
+    images: ['/app/dashboard.png'],
   },
   robots: {
     index: true,

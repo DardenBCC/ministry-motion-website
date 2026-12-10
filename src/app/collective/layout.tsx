@@ -29,11 +29,13 @@ export const metadata: Metadata = {
       'Belong to a community of worship leaders growing together. Cohorts, mentorship, interest groups, and recognized credentials.',
     type: 'website',
     siteName: 'Worship Collective',
+    images: ['/app/dashboard.png'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Worship Collective',
     description: 'A membership community where worship leaders belong, connect, and grow together.',
+    images: ['/app/dashboard.png'],
   },
 };
 
