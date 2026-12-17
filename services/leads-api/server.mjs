@@ -170,7 +170,21 @@ async function handleLeadsPost(req, res) {
       createdAt: new Date().toISOString(),
       status: 'new',
     });
-    void fetch(SPINE_LEADS_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ firstName: cleanFirstName, lastName: cleanLastName, email: cleanEmail, source: 'ministrymotion', organizationName: cleanChurchName, notes: cleanNotes }) }).catch(() => {});
+    const incomingSource = typeof body.source === 'string' ? body.source.trim() : '';
+    if (!incomingSource || incomingSource === 'ministrymotion') {
+      void fetch(SPINE_LEADS_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          firstName: typeof body.firstName === 'string' ? body.firstName.trim() : '',
+          lastName: typeof body.lastName === 'string' ? body.lastName.trim() : '',
+          email,
+          source: 'ministrymotion',
+          organizationName: typeof body.churchName === 'string' ? body.churchName.trim() : '',
+          notes: typeof body.notes === 'string' ? body.notes.trim() : '',
+        }),
+      }).catch(() => {});
+    }
     leadId = docRef.id;
     firestoreOk = true;
   } catch (firestoreError) {
