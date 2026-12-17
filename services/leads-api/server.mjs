@@ -150,6 +150,11 @@ async function handleLeadsPost(req, res) {
   }
   body.email = email;
 
+  const firstName = (typeof body.firstName === 'string' ? body.firstName.trim() : '') || email.split('@')[0] || 'Visitor';
+  const lastName = (typeof body.lastName === 'string' ? body.lastName.trim() : '') || 'Ministry';
+  body.firstName = firstName;
+  body.lastName = lastName;
+
   const smsConsent = body.smsConsent === true;
   body.smsConsent = smsConsent;
   body.smsConsentText = smsConsent && typeof body.smsConsentText === 'string' ? body.smsConsentText : null;
@@ -176,8 +181,8 @@ async function handleLeadsPost(req, res) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          firstName: typeof body.firstName === 'string' ? body.firstName.trim() : '',
-          lastName: typeof body.lastName === 'string' ? body.lastName.trim() : '',
+          firstName,
+          lastName,
           email,
           source: 'ministrymotion',
           organizationName: typeof body.churchName === 'string' ? body.churchName.trim() : '',
