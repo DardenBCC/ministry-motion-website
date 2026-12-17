@@ -1,3 +1,4 @@
+const SPINE_LEADS_URL = process.env.SPINE_LEADS_URL || 'https://lovecode-spine-uazjbt2grq-ue.a.run.app/leads';
 import http from 'node:http';
 import { Firestore } from '@google-cloud/firestore';
 
@@ -169,6 +170,21 @@ async function handleLeadsPost(req, res) {
       createdAt: new Date().toISOString(),
       status: 'new',
     });
+    const incomingSource = typeof body.source === 'string' ? body.source.trim() : '';
+    if (!incomingSource || incomingSource === 'ministrymotion') {
+      void fetch(SPINE_LEADS_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          firstName: typeof body.firstName === 'string' ? body.firstName.trim() : '',
+          lastName: typeof body.lastName === 'string' ? body.lastName.trim() : '',
+          email,
+          source: 'ministrymotion',
+          organizationName: typeof body.churchName === 'string' ? body.churchName.trim() : '',
+          notes: typeof body.notes === 'string' ? body.notes.trim() : '',
+        }),
+      }).catch(() => {});
+    }
     leadId = docRef.id;
     firestoreOk = true;
   } catch (firestoreError) {

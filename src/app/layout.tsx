@@ -3,6 +3,7 @@ import { Inter, Poppins } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { StructuredData } from '@/components/structured-data';
+import { FunnelTracker } from '@/components/funnel-tracker';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -97,6 +98,7 @@ export default function RootLayout({
         )}
         suppressHydrationWarning
       >
+        <FunnelTracker />
         <StructuredData />
         {children}
         <script
